@@ -1,0 +1,21 @@
+# GameMaker Studio 2 specific
+*.win
+*.zip
+*.yy.bak
+*.resource_order
+options/
+datafiles/
+extensions/
+
+# IDE
+.vs/
+*.suo
+*.user
+
+# Build outputs
+build/
+export/
+
+# OS generated files
+.DS_Store
+Thumbs.db
